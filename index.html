@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matka World - Online Matka Play</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #fff; color: #111; display: flex; justify-content: center; align-items: center; flex-direction: column; min-height: 100vh; padding: 20px; }
+    .app-container { max-width: 1000px; width: 100%; }
+    .app-header { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 20px; border-bottom: 1px solid #eee; padding-bottom: 20px; }
+    .app-logo { width: 120px; height: 120px; border-radius: 20px; object-fit: cover; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+    .app-info h1 { font-size: 1.6rem; font-weight: 600; color: #000; }
+    .dev-link { color: #007e33; text-decoration: none; font-weight: 500; display: block; margin-top: 5px; font-size: 0.95rem; }
+    .stats { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 12px; }
+    .stats div { text-align: center; }
+    .stats span { font-weight: 600; display: block; font-size: 1.1rem; }
+    .stats p { font-size: 0.85rem; color: #555; }
+    .install-btn { display: inline-block; background: linear-gradient(90deg, #ff6600, #ffcc00); color: #fff; font-weight: 600; padding: 12px 45px; border-radius: 8px; cursor: pointer; margin-top: 18px; transition: 0.3s ease; font-size: 1rem; text-decoration: none; }
+    .install-btn:hover { opacity: 0.9; transform: scale(1.05); }
+    .wishlist { display: inline-block; margin-left: 15px; color: #007e33; text-decoration: none; font-weight: 500; }
+    .wishlist:hover { text-decoration: underline; }
+    .screenshots { margin-top: 40px; overflow-x: auto; padding-bottom: 10px; }
+    .slider { display: flex; gap: 20px; }
+    .slider img { width: 240px; border-radius: 15px; box-shadow: 0 2px 10px rgba(0,0,0,0.2); flex-shrink: 0; transition: transform 0.3s ease; }
+    .slider img:hover { transform: scale(1.05); }
+    @media (max-width: 768px) {
+      .app-header { flex-direction: column; align-items: center; text-align: center; }
+      .app-logo { width: 100px; height: 100px; }
+      .stats { justify-content: center; }
+      .slider img { width: 180px; }
+      .install-btn { width: 80%; }
+    }
+  </style>
+
+  <script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '921609673341523');
+fbq('track', 'PageView');
+  </script>
+
+</head>
+<body>
+
+<section class="app-container">
+  <div class="app-header">
+    <img src="https://divinehaven.online/image/matka world.jpg" class="app-logo">
+
+    <div class="app-info">
+      <h1>Matka World - Online Matka Play</h1>
+      <a href="https://divinehaven.online/image/MatkaWorld.apk" class="dev-link" download>Matka World Game</a>
+
+      <div class="stats">
+        <div><span>4.9★</span><p>562 reviews</p></div>
+        <div><span>10T+</span><p>Downloads</p></div>
+        <div><span>4+</span><p>Rated for 4+</p></div>
+        <div><span>12.09 MB</span></div>
+      </div>
+
+      <a href="https://divinehaven.online/image/MatkaWorld.apk" download class="install-btn">Install</a>
+      <a href="https://divinehaven.online/image/MatkaWorld.apk" class="wishlist">★ Add to wishlist</a>
+    </div>
+  </div>
+
+  <div class="screenshots">
+    <div class="slider">
+      <img src="https://divinehaven.online/image/screen-1.jpeg">
+      <img src="https://divinehaven.online/image/screen-2.jpeg">
+      <img src="https://divinehaven.online/image/screen-3.jpeg">
+      <img src="https://divinehaven.online/image/screen-4.jpeg">
+      <img src="https://divinehaven.online/image/screen-5.jpeg">
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
